@@ -1,7 +1,7 @@
 import { cn } from "@/lib/cn";
 import type { HTMLAttributes } from "react";
 
-type Tag = "p" | "dt";
+type Tag = "p" | "dt" | "h2";
 type Variant = "muted" | "primary" | "plain";
 
 interface BadgeProps extends HTMLAttributes<HTMLElement> {

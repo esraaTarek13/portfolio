@@ -51,6 +51,64 @@
       }
     }
   },
+  "resume": {
+    "eyebrow": "Resume",
+    "title": "Where I've worked and what I know.",
+    "skills": {
+      "title": "Skills",
+      "groups": {
+        "languages": "Languages",
+        "frameworks": "Frameworks & Libraries",
+        "stateData": "State & Data",
+        "forms": "Forms & Validation",
+        "tools": "Tools",
+        "practices": "Practices"
+      }
+    },
+    "experience": {
+      "title": "Experience",
+      "items": [
+        {
+          "role": "Front-End Intern",
+          "company": "Active4Web",
+          "period": "Aug 2026 – Oct 2026",
+          "points": [
+            "Built responsive websites and admin dashboards with React and Next.js on real company projects that shipped to production.",
+            "Integrated REST APIs to fetch, display, and update live data across dashboards and websites."
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Education and training",
+      "items": [
+        {
+          "title": "B.Sc. in Computer Science",
+          "institution": "Arab Open University (AOU)",
+          "period": "2025 – 2028 (expected)",
+          "meta": "GPA 3.5 / 4.0"
+        },
+        {
+          "title": "Front-End Development Program",
+          "institution": "EraaSoft",
+          "period": "2025 · 6 months",
+          "description": "Six months of front-end training, ending with the Kemet University graduation project."
+        },
+        {
+          "title": "Front-End Mentorship Program",
+          "institution": "EraaSoft",
+          "period": "2026 · 1 month",
+          "description": "Worked on a real production API with Git workflows, code reviews, Slack, and daily stand-ups."
+        },
+        {
+          "title": "Digitera Program Bootcamp",
+          "institution": "EraaSoft and iCareer",
+          "period": "2026 · 2 weeks tech + 3 months soft skills",
+          "description": "Two weeks of technical training covering the full software delivery process, followed by a three-month soft-skills program."
+        }
+      ]
+    }
+  },
   "work": {
     "eyebrow": "Work",
     "title": "A working catalogue of what I’ve built.",
