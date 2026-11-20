@@ -29,7 +29,7 @@ export default function ProjectCard({
           className="transition-[scale] duration-(--dur-m) ease-brand group-hover:scale-105"
         />
       </div>
-      <div className="bg-elev p-4">
+      <div className="bg-elev p-4 transition-colors duration-(--dur-l) ease-brand">
         <TitleBlock
           badge={category}
           title={name}
