@@ -10,7 +10,7 @@ export default function ContactInfo() {
 
   return (
     <dl className="space-y-6">
-      {contactItems.map(({ key, value, href, ltr, links }) => (
+      {contactItems.map(({ key, value, valueKey, href, ltr, links }) => (
         <InfoRow key={key} label={t(`contact.info.${key}`)}>
           {links ? (
             <ul className="flex flex-wrap gap-x-2">
@@ -34,11 +34,9 @@ export default function ContactInfo() {
               {value}
             </a>
           ) : (
-            (value ?? (
-              <span className="transition-colors duration-(--dur-s) ease-brand">
-                {t(`contact.info.${key}Value`)}
-              </span>
-            ))
+            <span className="transition-colors duration-(--dur-s) ease-brand">
+              {valueKey ? t(valueKey) : value}
+            </span>
           )}
         </InfoRow>
       ))}

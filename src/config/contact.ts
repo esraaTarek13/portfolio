@@ -1,3 +1,8 @@
+import type en from "@/i18n/locales/en.json";
+
+type ContactInfoKey = keyof typeof en.contact.info;
+type ContactValueKey = Extract<ContactInfoKey, `${string}Value`>;
+
 export const WHATSAPP_NUMBER = "201031611085";
 
 interface ContactLink {
@@ -6,8 +11,9 @@ interface ContactLink {
 }
 
 interface ContactItem {
-  key: "email" | "phone" | "location" | "online";
+  key: Exclude<ContactInfoKey, ContactValueKey>;
   value?: string;
+  valueKey?: `contact.info.${ContactValueKey}`;
   href?: string;
   ltr?: boolean;
   links?: readonly ContactLink[];
@@ -26,11 +32,14 @@ export const contactItems: readonly ContactItem[] = [
     href: `tel:+${WHATSAPP_NUMBER}`,
     ltr: true,
   },
-  { key: "location" },
+  { key: "location", valueKey: "contact.info.locationValue" },
   {
     key: "online",
     links: [
-      { label: "LinkedIn", href: "https://linkedin.com/in/esraa-tarek-frontend" },
+      {
+        label: "LinkedIn",
+        href: "https://linkedin.com/in/esraa-tarek-frontend",
+      },
       { label: "GitHub", href: "https://github.com/esraaTarek13" },
     ],
   },
