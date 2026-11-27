@@ -26,7 +26,15 @@ export const skillGroups: SkillGroup[] = [
   {
     key: "frameworks",
     icon: LuComponent,
-    skills: ["React.js", "Next.js", "Tailwind CSS", "Bootstrap", "Radix UI"],
+    skills: [
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Radix UI",
+      "next-intl",
+      "react-i18next",
+    ],
   },
   {
     key: "stateData",
