@@ -6,6 +6,7 @@ import type { Project } from "@/config/projects";
 import ExternalLink from "../atoms/ExternalLink";
 import Image from "../atoms/Image";
 import Paragraph from "../atoms/Paragraph";
+import DemoAccounts from "../molecules/DemoAccounts";
 import StackList from "../molecules/StackList";
 import TitleBlock from "../molecules/TitleBlock";
 import Button from "../atoms/Button";
@@ -16,6 +17,7 @@ interface ProjectPanelProps {
 }
 
 const TITLE_ID = "project-panel-title";
+const DEMO_ID = "project-panel-demo";
 
 export default function ProjectPanel({ project, onClose }: ProjectPanelProps) {
   const { t, i18n } = useTranslation();
@@ -104,6 +106,18 @@ export default function ProjectPanel({ project, onClose }: ProjectPanelProps) {
                   <Paragraph variant="body" className="mt-5.5 max-w-none">
                     {t(`work.projects.${project.key}.description`)}
                   </Paragraph>
+
+                  {project.demoAccounts && (
+                    <section aria-labelledby={DEMO_ID} className="mt-6.5">
+                      <h4
+                        id={DEMO_ID}
+                        className="mb-3 font-display text-lg text-text"
+                      >
+                        {t("work.demo.title")}
+                      </h4>
+                      <DemoAccounts accounts={project.demoAccounts} />
+                    </section>
+                  )}
 
                   <ExternalLink href={project.liveUrl} className="mt-6.5">
                     {t("work.panel.viewLive")}

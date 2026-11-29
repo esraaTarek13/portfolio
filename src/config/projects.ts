@@ -6,6 +6,14 @@ export type ProjectCategory =
 
 export type ProjectKey = "kemet" | "bookshop" | "designbox";
 
+export type PortalRole = "admin" | "faculty" | "student";
+
+export interface DemoAccount {
+  role: PortalRole;
+  email: string;
+  password: string;
+}
+
 export interface Project {
   key: ProjectKey;
   name: string;
@@ -13,6 +21,7 @@ export interface Project {
   image: string;
   liveUrl: string;
   stack: readonly string[];
+  demoAccounts?: readonly DemoAccount[];
 }
 
 export const projects: readonly Project[] = [
@@ -34,6 +43,11 @@ export const projects: readonly Project[] = [
       "Recharts",
       "Radix UI",
       "Axios",
+    ],
+    demoAccounts: [
+      { role: "admin", email: "abdelrahman@kemet.edu", password: "123456789" },
+      { role: "faculty", email: "dr.layla@kemet.edu", password: "123456789" },
+      { role: "student", email: "jana.ahmed@kemet.edu", password: "123456789" },
     ],
   },
   {

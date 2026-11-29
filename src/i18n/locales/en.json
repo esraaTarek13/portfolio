@@ -124,6 +124,18 @@
       "viewLive": "View live project",
       "newTab": "(opens in a new tab)"
     },
+    "demo": {
+      "title": "Demo accounts",
+      "caption": "Demo login credentials for each portal",
+      "portal": "Portal",
+      "email": "Email",
+      "password": "Password",
+      "roles": {
+        "admin": "Admin",
+        "faculty": "Faculty",
+        "student": "Student"
+      }
+    },
     "projects": {
       "kemet": {
         "name": "Kemet University",
@@ -137,7 +149,7 @@
       },
       "designbox": {
         "name": "Design Box",
-        "alt": "Design-Box screenshot",
+        "alt": "Design Box screenshot",
         "description": "A responsive multi-page showcase website for an interior design materials company, with a brand carousel and a project gallery."
       }
     }
